@@ -1,0 +1,393 @@
+
+/* Main hero layout */
+.hero {
+  min-height: 410px;
+  display: grid;
+  grid-template-columns: 48% 52%;
+  align-items: center;
+  background: #f8f8f2;
+  overflow: hidden;
+}
+
+/* Left content area */
+.hero-content {
+  padding: 35px 0 35px 6.2%;
+  max-width: 620px;
+  position: relative;
+  z-index: 2;
+}
+
+.hero-tag {
+  display: inline-block;
+  background: #e0fade;
+  color: #205b40;
+  padding: 7px 13px;
+  border-radius: 25px;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 13px;
+}
+
+/* Main heading */
+.hero-content h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(36px, 4vw, 49px);
+  line-height: 1.12;
+  color: #143c2e;
+  margin-bottom: 9px;
+}
+
+.hero-content h3 {
+  font-family: Georgia, serif;
+  font-size: 18px;
+  color: #205a40;
+  margin-bottom: 10px;
+}
+
+.university {
+  color: #35483d;
+  font-size: 15px;
+  margin-bottom: 17px;
+}
+
+.hero-description {
+  color: #414d44;
+  font-size: 14px;
+  line-height: 1.65;
+  max-width: 500px;
+  margin-bottom: 20px;
+}
+
+/* Action buttons */
+.hero-buttons {
+  display: flex;
+  gap: 13px;
+  margin-bottom: 19px;
+}
+
+.btn-primary,
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.btn-primary {
+  background: #18543b;
+  color: white;
+}
+
+.btn-primary:hover {
+  background: #103e2b;
+  transform: translateY(-2px);
+}
+
+.btn-secondary {
+  border: 1px solid #235b42;
+  color: #20563e;
+  background: transparent;
+}
+
+.btn-secondary:hover {
+  background: #e7efe7;
+}
+
+/* Social profile links */
+/* Academic social media buttons */
+.social-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-top: 5px;
+}
+
+.social-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  text-decoration: none;
+  background: #ffffff;
+  color: #315b46;
+  border: 1px solid #e5eae3;
+  border-radius: 25px;
+  padding: 9px 13px;
+  font-size: 12px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.social-links a svg {
+  font-size: 16px;
+  flex-shrink: 0;
+}
+
+.social-links a:hover {
+  background: #18543b;
+  color: #ffffff;
+  border-color: #18543b;
+  transform: translateY(-2px);
+}
+
+/* Right side visual container */
+.hero-visual {
+  height: 410px;
+  position: relative;
+  overflow: hidden;
+  background: #dce9d9;
+}
+
+/* UPM campus image */
+.campus-background {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(248, 248, 242, 0.05),
+      rgba(20, 55, 38, 0.08)
+    ),
+    url("/images/upm-campus.jpg");
+
+  background-size: cover;
+  background-position: center;
+}
+
+/* Remove the decorative curved shape */
+.hero-curve {
+  display: none;
+}
+
+/* Full right-side image area */
+.hero-visual {
+  height: 510px;
+  width: 100%;
+  position: relative;
+  overflow: visible;
+  background: transparent;
+}
+
+/* Hide separate background if Bristy's image
+   already includes the UPM campus */
+.hero-curve {
+  display: none;
+}
+
+/* Make Bristy's complete image cover the right side */
+.bristi-image {
+  position: absolute;
+  inset: 0;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+  object-position: center 25%;
+
+  border-radius: 0;
+  border: none;
+  z-index: 2;
+}
+
+
+/* Tablet and mobile responsive layout */
+@media (max-width: 768px) {
+  .hero {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-content {
+    padding: 35px 6%;
+  }
+
+  .hero-visual {
+    height: 400px;
+  }
+
+  .hero-curve {
+    display: none;
+  }
+
+  .bristi-image {
+    width: 65%;
+    right: 17%;
+  }
+}
+
+.bristi-image {
+  position: absolute;
+  inset: 0;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+  object-position: center;
+
+  border: none;
+  border-radius: 0;
+    /* Asymmetric curved shape matching your reference */
+  clip-path: polygon(
+    28% 0%,
+    25% 7%,
+    22% 15%,
+    19% 25%,
+    16% 36%,
+    13% 48%,
+    10% 60%,
+    7% 72%,
+    4% 82%,
+    1% 90%,
+    0% 94%,
+    3% 96%,
+    8% 98%,
+    15% 99%,
+    100% 100%,
+    100% 0%
+  );
+}
+/* Responsive image */
+@media (max-width: 768px) {
+  .hero-visual {
+    height: 400px;
+  }
+
+  .bristi-image {
+    clip-path: none;
+    border-radius: 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-content h1 {
+    font-size: 34px;
+  }
+
+  .hero-content h3 {
+    font-size: 16px;
+  }
+
+  .hero-buttons {
+    flex-wrap: wrap;
+  }
+
+  .hero-visual {
+    height: 330px;
+  }
+
+  .bristi-image {
+    width: 75%;
+    right: 12%;
+  }
+}
+@media (max-width: 768px) {
+  .hero-visual {
+    height: 400px;
+    width: 100%;
+  }
+
+  .bristi-image {
+    width: 100%;
+    height: 100%;
+    right: 0;
+    object-fit: cover;
+  }
+}
+
+
+/* icon area */
+
+/* ========================================
+   ACADEMIC HIGHLIGHTS SECTION
+======================================== */
+
+.highlights {
+  width: 100%;
+  min-height: 95px;
+
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  align-items: center;
+
+  padding: 18px 5%;
+
+  background: #fffefa;
+  border-top: 1px solid #e7ebe3;
+  border-bottom: 1px solid #e7ebe3;
+}
+
+/* Individual highlight item */
+.highlight-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 17px;
+
+  padding: 5px 20px;
+  min-height: 55px;
+
+  border-right: 1px solid #d9dfd7;
+}
+
+/* Remove divider from the last item */
+.highlight-item:last-child {
+  border-right: none;
+}
+
+/* Highlight icons */
+.highlight-icon {
+  font-size: 34px;
+  color: #18543b;
+  flex-shrink: 0;
+}
+
+/* Text container */
+.highlight-info h3 {
+  font-family: Georgia, serif;
+  font-size: 15px;
+  color: #173d2e;
+  margin-bottom: 5px;
+}
+
+.highlight-info p {
+  font-size: 12px;
+  color: #5d6b61;
+  line-height: 1.5;
+}
+
+/* Tablet responsive layout */
+@media (max-width: 900px) {
+  .highlights {
+    grid-template-columns: repeat(2, 1fr);
+    row-gap: 20px;
+  }
+
+  .highlight-item:nth-child(2) {
+    border-right: none;
+  }
+}
+
+/* Mobile responsive layout */
+@media (max-width: 500px) {
+  .highlights {
+    grid-template-columns: 1fr;
+    padding: 20px 6%;
+  }
+
+  .highlight-item {
+    justify-content: flex-start;
+    border-right: none;
+    border-bottom: 1px solid #e3f2dd;
+    padding: 14px 5px;
+  }
+
+  .highlight-item:last-child {
+    border-bottom: none;
+  }
+}

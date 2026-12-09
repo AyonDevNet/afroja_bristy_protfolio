@@ -1,0 +1,119 @@
+
+/* Main Navbar */
+.navbar {
+  width: 100%;
+  min-height: 74px;
+  padding: 12px 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  background: #fffefa;
+  border-bottom: 1px solid #e8eee7;
+  position: relative;
+  z-index: 10;
+}
+
+/* Brand area */
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  color: #173c2e;
+  flex-shrink: 0;
+}
+
+.brand-logo {
+  width: 43px;
+  height: 43px;
+  border: 2px solid #245b42;
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+  font-family: Georgia, serif;
+  font-size: 22px;
+}
+
+.brand-info h3 {
+  font-family: Georgia, serif;
+  font-size: 15px;
+}
+
+.brand-info span {
+  font-size: 10px;
+  color: #69756d;
+}
+
+/* Navigation menu */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #29382f;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 10px 13px;
+  border-radius: 25px;
+  transition: 0.3s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  background: #19563c;
+  color: white;
+}
+
+/* Download CV */
+.nav-cv {
+  background: #18543b;
+  color: white;
+  text-decoration: none;
+  padding: 12px 19px;
+  border-radius: 9px;
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* Responsive Navbar */
+@media (max-width: 950px) {
+  .navbar {
+    flex-wrap: wrap;
+  }
+
+  .nav-links {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 500px) {
+  .navbar {
+    padding: 12px 4%;
+  }
+
+  .brand-info h3 {
+    font-size: 13px;
+  }
+
+  .nav-cv {
+    padding: 9px 12px;
+    font-size: 11px;
+  }
+
+  .nav-links {
+    gap: 3px;
+  }
+
+  .nav-links a {
+    font-size: 11px;
+    padding: 8px;
+  }
+}
