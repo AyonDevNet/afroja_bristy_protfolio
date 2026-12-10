@@ -1,0 +1,473 @@
+
+/* =========================================
+   RESEARCH PAGE - GLOBAL
+========================================= */
+
+.research-page {
+  background: #f8f8f1;
+  color: #263c32;
+  min-height: 100vh;
+}
+
+.research-container {
+  width: min(1200px, 88%);
+  margin: 0 auto;
+}
+
+/* =========================================
+   1. HERO SECTION
+========================================= */
+
+.research-hero {
+  padding: 85px 0 90px;
+  background: #f8f8f1;
+  border-bottom: 1px solid #e8eee7;
+}
+
+.research-eyebrow,
+.research-section-heading span,
+.research-summary-content > span {
+  display: block;
+  color: #28704e;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 18px;
+}
+
+.research-hero h1 {
+  max-width: 850px;
+  font-family: Georgia, serif;
+  color: #174b38;
+  font-size: clamp(38px, 5vw, 58px);
+  line-height: 1.2;
+  margin-bottom: 22px;
+}
+
+.research-hero h1 span {
+  color: #28704e;
+}
+
+.research-hero-description {
+  max-width: 730px;
+  color: #68776d;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.research-hero-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 28px;
+}
+
+.research-hero-tags span {
+  background: #e5eee4;
+  color: #18543b;
+  padding: 9px 15px;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* =========================================
+   SECTION HEADINGS
+========================================= */
+
+.current-research-section,
+.research-project-section,
+.research-interest-section {
+  padding: 85px 0;
+}
+
+.research-section-heading {
+  max-width: 720px;
+  margin-bottom: 38px;
+}
+
+.research-section-heading h2 {
+  color: #174b38;
+  font-family: Georgia, serif;
+  font-size: clamp(28px, 4vw, 36px);
+  margin-bottom: 14px;
+}
+
+.research-section-heading p {
+  color: #718077;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* =========================================
+   2. MASTER'S RESEARCH
+========================================= */
+
+.current-research-section {
+  background: #ffffff;
+}
+
+.main-research-card {
+  display: grid;
+  grid-template-columns: 1.4fr 0.8fr;
+  gap: 35px;
+  align-items: stretch;
+}
+
+.main-research-content {
+  background: #f8f8f1;
+  border: 1px solid #e3eae1;
+  border-radius: 18px;
+  padding: 35px;
+}
+
+.research-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: #28704e;
+  background: #e5eee4;
+  border-radius: 30px;
+  padding: 8px 13px;
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 23px;
+}
+
+.status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #3a9162;
+}
+
+.main-research-content h3 {
+  font-family: Georgia, serif;
+  color: #174b38;
+  font-size: 25px;
+  line-height: 1.55;
+  margin-bottom: 14px;
+}
+
+.research-university {
+  color: #28704e;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.main-research-description,
+.secondary-research-description {
+  color: #657369;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.research-focus-list {
+  display: grid;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.research-focus-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+}
+
+.research-focus-item > svg {
+  flex-shrink: 0;
+  color: #28704e;
+  font-size: 22px;
+  margin-top: 2px;
+}
+
+.research-focus-item strong {
+  display: block;
+  color: #244b38;
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+.research-focus-item p {
+  color: #849087;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* =========================================
+   RESEARCH METHODOLOGY CARD
+========================================= */
+
+.research-method-card {
+  background: #174b38;
+  color: white;
+  border-radius: 18px;
+  padding: 35px;
+}
+
+.method-icon {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.12);
+  font-size: 23px;
+  margin-bottom: 24px;
+}
+
+.research-method-card > span {
+  color: #c8dfca;
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  font-weight: 700;
+}
+
+.research-method-card h4 {
+  color: #ffffff;
+  font-family: Georgia, serif;
+  font-size: 23px;
+  margin: 12px 0 28px;
+}
+
+.method-item {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 26px;
+}
+
+.method-item:last-child {
+  margin-bottom: 0;
+}
+
+.method-item small {
+  flex-shrink: 0;
+  color: #d5e8d5;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.method-item strong {
+  display: block;
+  color: #ffffff;
+  font-size: 14px;
+  margin-bottom: 7px;
+}
+
+.method-item p {
+  color: #d0dfd1;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+/* =========================================
+   3. SECOND RESEARCH PROJECT
+========================================= */
+
+.research-project-section {
+  background: #f0f4ed;
+}
+
+.secondary-research-card {
+  background: #ffffff;
+  border: 1px solid #e2eae1;
+  border-radius: 18px;
+  padding: 38px;
+  box-shadow: 0 10px 30px rgba(23, 75, 56, 0.04);
+}
+
+.secondary-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.secondary-project-icon {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #18543b;
+  background: #e5eee4;
+  border-radius: 12px;
+  font-size: 23px;
+}
+
+.project-status {
+  color: #806b35;
+  background: #f6f0dc;
+  padding: 8px 13px;
+  border-radius: 30px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.secondary-research-card h3 {
+  max-width: 900px;
+  color: #174b38;
+  font-family: Georgia, serif;
+  font-size: 25px;
+  line-height: 1.55;
+  margin-bottom: 18px;
+}
+
+.secondary-research-description {
+  max-width: 850px;
+}
+
+.secondary-research-details {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-top: 32px;
+  padding-top: 25px;
+  border-top: 1px solid #e8eee7;
+}
+
+.secondary-research-details div {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.secondary-research-details span {
+  color: #8a978d;
+  font-size: 12px;
+}
+
+.secondary-research-details strong {
+  color: #244b38;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* =========================================
+   4. RESEARCH INTERESTS
+========================================= */
+
+.research-interest-section {
+  background: #ffffff;
+}
+
+.research-interest-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+}
+
+.research-interest-card {
+  padding: 30px;
+  background: #fffefa;
+  border: 1px solid #e3eae1;
+  border-radius: 16px;
+  transition: 0.3s ease;
+}
+
+.research-interest-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(23, 75, 56, 0.08);
+}
+
+.research-interest-card > svg {
+  color: #28704e;
+  font-size: 29px;
+  margin-bottom: 18px;
+}
+
+.research-interest-card h3 {
+  color: #174b38;
+  font-family: Georgia, serif;
+  font-size: 19px;
+  line-height: 1.5;
+  margin-bottom: 10px;
+}
+
+.research-interest-card p {
+  color: #718077;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* =========================================
+   5. RESEARCH VISION
+========================================= */
+
+.research-summary-section {
+  padding: 85px 0;
+  background: #174b38;
+}
+
+.research-summary-content {
+  max-width: 850px;
+}
+
+.research-summary-content > span {
+  color: #c4ddc8;
+}
+
+.research-summary-content h2 {
+  color: #ffffff;
+  font-family: Georgia, serif;
+  font-size: clamp(30px, 4vw, 42px);
+  line-height: 1.35;
+  margin-bottom: 22px;
+}
+
+.research-summary-content p {
+  color: #d7e5d9;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 850px) {
+  .main-research-card {
+    grid-template-columns: 1fr;
+  }
+
+  .secondary-research-details {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .research-container {
+    width: 90%;
+  }
+
+  .research-hero,
+  .current-research-section,
+  .research-project-section,
+  .research-interest-section,
+  .research-summary-section {
+    padding: 55px 0;
+  }
+
+  .main-research-content,
+  .research-method-card,
+  .secondary-research-card {
+    padding: 25px;
+  }
+
+  .research-interest-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .main-research-content h3,
+  .secondary-research-card h3 {
+    font-size: 21px;
+  }
+
+  .secondary-card-top {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

@@ -1,7 +1,6 @@
 
 import "./Home.css";
-import Navbar from "./components/Navbar";
-
+// import Navbar from "../components/Navbar"; 
 // Import academic social media icons
 import {
   SiGooglescholar,
@@ -28,7 +27,7 @@ function Home() {
     <>
 
       {/* ================= NAVBAR SECTION ================= */}
-      <Navbar />
+      {/* <Navbar /> */}
 
 
       {/* ================= HERO SECTION ================= */}

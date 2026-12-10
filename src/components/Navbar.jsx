@@ -1,35 +1,39 @@
 
+import { NavLink } from "react-router-dom";
 import "./Navbar.css";
 
-// Reusable navigation component
 function Navbar() {
   return (
     <header className="navbar">
 
-      {/* Website Logo and Brand Name */}
-      <a href="/" className="brand">
+      {/* Website branding */}
+      <NavLink to="/" className="brand">
         <div className="brand-logo">AB</div>
 
         <div className="brand-info">
           <h3>Afroja Akter Bristy</h3>
           <span>Physics Education Researcher</span>
         </div>
-      </a>
+      </NavLink>
 
-      {/* Main navigation links */}
+      {/* Navigation links */}
       <nav className="nav-links">
-        <a href="/" className="active">Home</a>
-        <a href="/about">About</a>
-        <a href="/research">Research</a>
-        <a href="/teaching">Teaching</a>
-        <a href="/skills">Skills</a>
-        <a href="/awards">Awards</a>
-        <a href="/contact">Contact</a>
+        <NavLink to="/" end>Home</NavLink>
+        <NavLink to="/about">About</NavLink>
+        <NavLink to="/research">Research</NavLink>
+        <NavLink to="/teaching">Teaching</NavLink>
+        <NavLink to="/skills">Skills</NavLink>
+        <NavLink to="/awards">Awards</NavLink>
+        <NavLink to="/contact">Contact</NavLink>
       </nav>
 
-      {/* CV Download button */}
-      <a href="/documents/bristi-cv.pdf" className="nav-cv">
-        <span>↓</span> Download CV
+      {/* Download CV */}
+      <a
+        href="/documents/bristi-cv.pdf"
+        className="nav-cv"
+        download
+      >
+        ↓ Download CV
       </a>
 
     </header>

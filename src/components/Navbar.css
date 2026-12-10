@@ -1,18 +1,33 @@
 
-/* Main Navbar */
+/* =========================================
+   MAIN NAVBAR
+   Persistent navigation across all pages
+========================================= */
+
+
 .navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
   width: 100%;
   min-height: 74px;
-  padding: 12px 6%;
+
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 25px;
-  background: #fffefa;
+
+  padding: 12px 6%;
+  background: rgba(248, 248, 241, 0.96);
+  backdrop-filter: blur(12px);
   border-bottom: 1px solid #e8eee7;
-  position: relative;
-  z-index: 10;
 }
+
+/* Active page navigation style */
+.nav-links a.active {
+  background: #18543b;
+  color: white;
+}
+
 
 /* Brand area */
 .brand {

@@ -1,0 +1,347 @@
+
+/* =========================================
+   ABOUT PAGE - GLOBAL STYLES
+========================================= */
+
+.about-page {
+  background: #f8f8f1;
+  color: #263c32;
+  min-height: 100vh;
+}
+
+.about-container {
+  width: min(1200px, 88%);
+  margin: 0 auto;
+}
+
+/* =========================================
+   ABOUT HERO SECTION
+========================================= */
+
+.about-hero {
+  padding: 75px 0 85px;
+  background: #f8f8f1;
+}
+
+.about-eyebrow,
+.section-heading span,
+.thesis-content > span {
+  color: #28704e;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 18px;
+  display: block;
+}
+
+.about-hero h1 {
+  font-family: Georgia, serif;
+  color: #174b38;
+  font-size: clamp(38px, 5vw, 58px);
+  line-height: 1.15;
+  margin-bottom: 12px;
+}
+
+.about-hero h1 span {
+  color: #28704e;
+}
+
+.about-subtitle {
+  color: #68776d;
+  font-size: 17px;
+  margin-bottom: 48px;
+}
+
+.about-intro {
+  display: grid;
+  grid-template-columns: 1.5fr 0.8fr;
+  gap: 65px;
+  align-items: center;
+}
+
+.about-intro-text h2,
+.section-heading h2 {
+  font-family: Georgia, serif;
+  color: #174b38;
+  font-size: 30px;
+  margin-bottom: 22px;
+}
+
+.about-intro-text p {
+  color: #56645b;
+  font-size: 16px;
+  line-height: 1.9;
+  margin-bottom: 18px;
+  max-width: 680px;
+}
+
+/* =========================================
+   ACADEMIC PROFILE CARD
+========================================= */
+
+.about-profile-card {
+  background: #ffffff;
+  border: 1px solid #e3eae1;
+  border-radius: 18px;
+  padding: 30px;
+  box-shadow: 0 12px 35px rgba(23, 75, 56, 0.06);
+}
+
+.profile-card-icon,
+.education-icon {
+  width: 48px;
+  height: 48px;
+  background: #e5eee4;
+  color: #18543b;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 23px;
+  margin-bottom: 20px;
+}
+
+.about-profile-card h3 {
+  color: #174b38;
+  font-family: Georgia, serif;
+  font-size: 21px;
+  margin-bottom: 25px;
+}
+
+.profile-detail {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.profile-detail span {
+  color: #829087;
+  font-size: 12px;
+}
+
+.profile-detail strong {
+  color: #244b38;
+  font-size: 15px;
+}
+
+.profile-detail small {
+  color: #758078;
+  font-size: 13px;
+}
+
+.profile-divider {
+  height: 1px;
+  background: #e8eee7;
+  margin: 20px 0;
+}
+
+/* =========================================
+   ACADEMIC BACKGROUND
+========================================= */
+
+.academic-section {
+  background: #ffffff;
+  padding: 85px 0;
+}
+
+.section-heading {
+  max-width: 650px;
+  margin-bottom: 42px;
+}
+
+.section-heading h2 {
+  margin-bottom: 12px;
+}
+
+.section-heading p {
+  color: #718077;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.education-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+}
+
+.education-card {
+  border: 1px solid #e4ebe3;
+  border-radius: 16px;
+  padding: 30px;
+  background: #fffefa;
+  transition: 0.3s ease;
+}
+
+.education-card:hover,
+.interest-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(23, 75, 56, 0.08);
+}
+
+.education-date {
+  color: #8b9a8e;
+  font-size: 12px;
+}
+
+.education-card h3 {
+  color: #174b38;
+  font-family: Georgia, serif;
+  font-size: 23px;
+  margin: 12px 0 7px;
+}
+
+.education-subject {
+  color: #435a4c;
+  font-size: 15px;
+  margin-bottom: 7px;
+}
+
+.education-university {
+  color: #78847b;
+  font-size: 14px;
+}
+
+/* =========================================
+   RESEARCH INTERESTS
+========================================= */
+
+.research-interest-section {
+  padding: 85px 0;
+  background: #f0f4ed;
+}
+
+.interest-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.interest-card {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 16px;
+  border: 1px solid #e3eae1;
+  transition: 0.3s ease;
+}
+
+.interest-card > svg {
+  color: #28704e;
+  font-size: 30px;
+  margin-bottom: 20px;
+}
+
+.interest-card h3 {
+  color: #174b38;
+  font-family: Georgia, serif;
+  font-size: 19px;
+  line-height: 1.4;
+  margin-bottom: 12px;
+}
+
+.interest-card p {
+  color: #718077;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* =========================================
+   CURRENT RESEARCH / THESIS
+========================================= */
+
+.thesis-section {
+  padding: 85px 0;
+  background: #174b38;
+}
+
+.thesis-content {
+  max-width: 900px;
+}
+
+.thesis-content > span {
+  color: #c4ddc8;
+}
+
+.thesis-content h2 {
+  color: #ffffff;
+  font-family: Georgia, serif;
+  font-size: 36px;
+  margin-bottom: 25px;
+}
+
+.thesis-content h3 {
+  color: #f1f6ee;
+  font-family: Georgia, serif;
+  font-size: 24px;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.thesis-content p {
+  color: #d7e5d9;
+  font-size: 15px;
+  line-height: 1.9;
+  max-width: 750px;
+}
+
+.thesis-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 25px;
+}
+
+.thesis-tags span {
+  color: #174b38;
+  background: #e5eee4;
+  padding: 9px 15px;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 850px) {
+  .about-intro {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .interest-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .about-container {
+    width: 90%;
+  }
+
+  .about-hero,
+  .academic-section,
+  .research-interest-section,
+  .thesis-section {
+    padding: 55px 0;
+  }
+
+  .education-grid,
+  .interest-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-intro-text h2,
+  .section-heading h2 {
+    font-size: 26px;
+  }
+
+  .thesis-content h2 {
+    font-size: 29px;
+  }
+
+  .thesis-content h3 {
+    font-size: 20px;
+  }
+}
