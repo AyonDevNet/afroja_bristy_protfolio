@@ -1,0 +1,373 @@
+
+.awards-page {
+  background: #f8f8f1;
+  color: #24372d;
+  min-height: 100vh;
+  padding-bottom: 80px;
+}
+
+/* Hero */
+.awards-hero {
+  background: linear-gradient(120deg, #174b38, #23664b);
+  color: white;
+  min-height: 340px;
+  padding: 90px 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  overflow: hidden;
+}
+
+.awards-hero-content {
+  max-width: 720px;
+  z-index: 1;
+}
+
+.awards-eyebrow {
+  color: #d9a441;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.awards-hero h1 {
+  font-size: clamp(36px, 5vw, 55px);
+  line-height: 1.2;
+  margin: 18px 0;
+}
+
+.awards-hero h1 span {
+  color: #d9a441;
+}
+
+.awards-hero p {
+  color: #e0eae3;
+  font-size: 16px;
+  line-height: 1.8;
+  max-width: 620px;
+}
+
+.awards-hero-icon {
+  font-size: 150px;
+  color: rgba(255, 255, 255, 0.1);
+  padding-right: 30px;
+}
+
+/* Shared headings */
+.awards-section,
+.leadership-section,
+.olympiad-section {
+  padding: 80px 8%;
+}
+
+.awards-section-heading {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 45px;
+}
+
+.awards-section-heading > span {
+  color: #b18736;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.awards-section-heading h2 {
+  color: #174b38;
+  font-size: clamp(27px, 4vw, 35px);
+  margin: 14px 0;
+}
+
+.awards-section-heading p {
+  color: #6b786e;
+  line-height: 1.8;
+}
+
+/* Award cards */
+.award-highlight-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 25px;
+  max-width: 1050px;
+  margin: auto;
+}
+
+.award-highlight-card {
+  position: relative;
+  background: white;
+  border: 1px solid #e3e9df;
+  border-radius: 17px;
+  padding: 32px;
+  transition: 0.3s ease;
+}
+
+.award-highlight-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(23, 75, 56, 0.09);
+}
+
+.award-icon {
+  width: 55px;
+  height: 55px;
+  background: #e5eee4;
+  color: #174b38;
+  border-radius: 13px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 25px;
+  margin-bottom: 23px;
+}
+
+.award-year {
+  color: #b18736;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  display: block;
+  margin-bottom: 12px;
+}
+
+.award-highlight-card h3 {
+  color: #174b38;
+  font-size: 24px;
+  margin-bottom: 8px;
+}
+
+.award-highlight-card h4 {
+  color: #42594a;
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+
+.award-highlight-card p {
+  color: #6b786e;
+  font-size: 14px;
+  line-height: 1.8;
+  margin-bottom: 23px;
+}
+
+.award-status {
+  display: inline-block;
+  padding: 8px 14px;
+  background: #e5eee4;
+  color: #174b38;
+  font-size: 12px;
+  font-weight: 700;
+  border-radius: 30px;
+}
+
+/* Leadership */
+.leadership-section {
+  background: #eaf0e8;
+}
+
+.leadership-list {
+  max-width: 1050px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.leadership-card {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  padding: 26px;
+  background: white;
+  border: 1px solid #e1e9df;
+  border-radius: 15px;
+  transition: 0.3s ease;
+}
+
+.leadership-card:hover {
+  transform: translateX(5px);
+  box-shadow: 0 10px 25px rgba(23, 75, 56, 0.07);
+}
+
+.leadership-icon {
+  flex-shrink: 0;
+  width: 55px;
+  height: 55px;
+  background: #e5eee4;
+  color: #174b38;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 23px;
+}
+
+.leadership-content {
+  flex: 1;
+}
+
+.leadership-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 18px;
+  color: #b18736;
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 9px;
+}
+
+.leadership-meta span:last-child {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.leadership-content h3 {
+  color: #174b38;
+  font-size: 20px;
+  margin-bottom: 9px;
+}
+
+.leadership-content p {
+  color: #6b786e;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.leadership-number {
+  color: #dce5dc;
+  font-size: 25px;
+  font-weight: 700;
+}
+
+/* Olympiad */
+.olympiad-grid {
+  max-width: 1050px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.olympiad-card {
+  background: white;
+  padding: 30px;
+  border: 1px solid #e3e9df;
+  border-radius: 16px;
+  transition: 0.3s ease;
+}
+
+.olympiad-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(23, 75, 56, 0.08);
+}
+
+.olympiad-icon {
+  width: 48px;
+  height: 48px;
+  background: #e5eee4;
+  color: #174b38;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 11px;
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+
+.olympiad-card > span {
+  color: #b18736;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.olympiad-card h3 {
+  color: #174b38;
+  font-size: 21px;
+  margin: 12px 0;
+}
+
+.olympiad-card p {
+  color: #6b786e;
+  font-size: 14px;
+  line-height: 1.8;
+  margin-bottom: 20px;
+}
+
+.participation-label {
+  display: inline-block;
+  background: #f0f4ee;
+  color: #315b43;
+  padding: 7px 13px;
+  font-size: 12px;
+  font-weight: 700;
+  border-radius: 30px;
+}
+
+/* Closing */
+.awards-closing {
+  max-width: 850px;
+  margin: 20px auto 0;
+  padding: 55px 30px;
+  text-align: center;
+}
+
+.awards-closing > svg {
+  color: #b18736;
+  font-size: 35px;
+  margin-bottom: 18px;
+}
+
+.awards-closing h2 {
+  color: #174b38;
+  font-size: clamp(24px, 4vw, 32px);
+  margin-bottom: 15px;
+}
+
+.awards-closing p {
+  color: #6b786e;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* Responsive */
+@media (max-width: 700px) {
+  .awards-hero {
+    padding: 70px 6%;
+    min-height: 290px;
+  }
+
+  .awards-hero-icon {
+    display: none;
+  }
+
+  .awards-section,
+  .leadership-section,
+  .olympiad-section {
+    padding: 60px 6%;
+  }
+
+  .award-highlight-grid,
+  .olympiad-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .leadership-card {
+    align-items: flex-start;
+    padding: 21px;
+    gap: 14px;
+  }
+
+  .leadership-number {
+    display: none;
+  }
+
+  .leadership-icon {
+    width: 45px;
+    height: 45px;
+    font-size: 19px;
+  }
+
+  .leadership-content h3 {
+    font-size: 18px;
+  }
+}

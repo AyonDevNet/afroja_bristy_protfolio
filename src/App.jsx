@@ -18,37 +18,46 @@ import Navbar from "./components/Navbar";
 import Home from "./pages/Home";
 import About from "./pages/About";
 import Research from "./pages/research";
+import Teaching from "./pages/Teaching";
+import Skills from "./pages/Skills";
+import Awards from "./pages/Awards";
+import Contact from "./pages/Contact";
 
 function App() {
   return (
     <BrowserRouter>
-
       {/* Navbar stays visible on every page */}
       <Navbar />
 
-      {/* React displays pages according to the URL */}
+      {/* Render pages according to the URL */}
       <Routes>
-
-        {/* Home page */}
+        {/* Home Page */}
         <Route path="/" element={<Home />} />
 
-        {/* About page */}
+        {/* About Page */}
         <Route path="/about" element={<About />} />
 
-        {/* Research page */}
+        {/* Research Page */}
         <Route path="/research" element={<Research />} />
 
-        {/* Other pages - placeholders for now */}
-        <Route path="/teaching" element={<div>Teaching Page</div>} />
-        <Route path="/skills" element={<div>Skills Page</div>} />
-        <Route path="/awards" element={<div>Awards Page</div>} />
-        <Route path="/contact" element={<div>Contact Page</div>} />
+        {/* Teaching Page */}
+        <Route path="/teaching" element={<Teaching />} />
+
+        {/* Skills Page */}
+        <Route path="/skills" element={<Skills />} />
+
+        {/* Awards & Achievements Page */}
+        <Route path="/awards" element={<Awards />} />
+
+        {/* Contact & References Page */}
+        <Route path="/contact" element={<Contact />} />
 
         {/* Redirect unknown URLs to Home */}
-        <Route path="*" element={<Navigate to="/" replace />} />
-
+        <Route
+          path="*"
+          element={<Navigate to="/" replace />}
+        />
       </Routes>
-
     </BrowserRouter>
   );
 }

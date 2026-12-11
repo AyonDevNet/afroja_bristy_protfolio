@@ -1,12 +1,13 @@
 
 /* =========================================
-   ABOUT PAGE - GLOBAL STYLES
+   ABOUT PAGE - GLOBAL
 ========================================= */
 
 .about-page {
   background: #f8f8f1;
   color: #263c32;
   min-height: 100vh;
+  overflow: hidden;
 }
 
 .about-container {
@@ -14,31 +15,56 @@
   margin: 0 auto;
 }
 
-/* =========================================
-   ABOUT HERO SECTION
-========================================= */
-
-.about-hero {
-  padding: 75px 0 85px;
-  background: #f8f8f1;
+.about-page p {
+  line-height: 1.9;
 }
 
+/* =========================================
+   SHARED SECTION HEADING
+========================================= */
+
 .about-eyebrow,
-.section-heading span,
-.thesis-content > span {
+.section-heading span {
+  display: block;
   color: #28704e;
   font-size: 12px;
   font-weight: 700;
   letter-spacing: 2px;
   margin-bottom: 18px;
-  display: block;
+}
+
+.section-heading {
+  max-width: 720px;
+  margin-bottom: 42px;
+}
+
+.section-heading h2 {
+  font-family: Georgia, serif;
+  color: #174b38;
+  font-size: clamp(29px, 4vw, 38px);
+  margin-bottom: 14px;
+}
+
+.section-heading p {
+  color: #718077;
+  font-size: 15px;
+}
+
+/* =========================================
+   1. ABOUT HERO
+========================================= */
+
+.about-hero {
+  padding: 75px 0 85px;
+  background: #f8f8f1;
+  border-bottom: 1px solid #e8eee7;
 }
 
 .about-hero h1 {
   font-family: Georgia, serif;
   color: #174b38;
   font-size: clamp(38px, 5vw, 58px);
-  line-height: 1.15;
+  line-height: 1.2;
   margin-bottom: 12px;
 }
 
@@ -59,8 +85,7 @@
   align-items: center;
 }
 
-.about-intro-text h2,
-.section-heading h2 {
+.about-intro-text h2 {
   font-family: Georgia, serif;
   color: #174b38;
   font-size: 30px;
@@ -69,8 +94,7 @@
 
 .about-intro-text p {
   color: #56645b;
-  font-size: 16px;
-  line-height: 1.9;
+  font-size: 15px;
   margin-bottom: 18px;
   max-width: 680px;
 }
@@ -136,27 +160,77 @@
 }
 
 /* =========================================
-   ACADEMIC BACKGROUND
+   2. ACADEMIC JOURNEY
 ========================================= */
 
-.academic-section {
+.journey-section {
   background: #ffffff;
-  padding: 85px 0;
+  padding: 90px 0;
 }
 
-.section-heading {
-  max-width: 650px;
+.journey-content {
+  display: grid;
+  grid-template-columns: 65px 1fr;
+  gap: 20px;
+  max-width: 1000px;
   margin-bottom: 42px;
 }
 
-.section-heading h2 {
-  margin-bottom: 12px;
+.journey-marker {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 
-.section-heading p {
-  color: #718077;
+.journey-icon {
+  width: 48px;
+  height: 48px;
+  background: #e5eee4;
+  color: #18543b;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 21px;
+  flex-shrink: 0;
+}
+
+.journey-line {
+  width: 1px;
+  flex: 1;
+  min-height: 80px;
+  background: #d7e5d7;
+  margin-top: 12px;
+}
+
+.journey-text {
+  padding: 5px 0 0 10px;
+}
+
+.journey-text h3 {
+  color: #174b38;
+  font-family: Georgia, serif;
+  font-size: 23px;
+  margin-bottom: 17px;
+}
+
+.journey-text p {
+  color: #647268;
   font-size: 15px;
-  line-height: 1.8;
+  margin-bottom: 16px;
+}
+
+.journey-last {
+  margin-bottom: 0;
+}
+
+/* =========================================
+   3. ACADEMIC BACKGROUND
+========================================= */
+
+.academic-section {
+  background: #f0f4ed;
+  padding: 85px 0;
 }
 
 .education-grid {
@@ -169,12 +243,11 @@
   border: 1px solid #e4ebe3;
   border-radius: 16px;
   padding: 30px;
-  background: #fffefa;
+  background: #ffffff;
   transition: 0.3s ease;
 }
 
-.education-card:hover,
-.interest-card:hover {
+.education-card:hover {
   transform: translateY(-5px);
   box-shadow: 0 12px 30px rgba(23, 75, 56, 0.08);
 }
@@ -203,145 +276,341 @@
 }
 
 /* =========================================
-   RESEARCH INTERESTS
+   4. RESEARCH PHILOSOPHY
 ========================================= */
 
-.research-interest-section {
-  padding: 85px 0;
-  background: #f0f4ed;
+.philosophy-section {
+  background: #174b38;
+  padding: 95px 0;
 }
 
-.interest-grid {
+.philosophy-layout {
+  display: grid;
+  grid-template-columns: 0.8fr 1.5fr;
+  gap: 80px;
+}
+
+.philosophy-heading > span,
+.beyond-heading > span {
+  display: block;
+  color: #c4ddc8;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 22px;
+}
+
+.philosophy-heading h2,
+.beyond-heading h2 {
+  color: #ffffff;
+  font-family: Georgia, serif;
+  font-size: clamp(36px, 4.5vw, 52px);
+  line-height: 1.25;
+}
+
+.philosophy-heading h2 span,
+.beyond-heading h2 span {
+  color: #b8d6bd;
+}
+
+.philosophy-icon,
+.beyond-icon {
+  width: 55px;
+  height: 55px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255,255,255,0.12);
+  border: 1px solid rgba(255,255,255,0.15);
+  border-radius: 15px;
+  color: #e0eee0;
+  font-size: 25px;
+  margin-top: 35px;
+}
+
+.philosophy-content p {
+  color: #d7e5d9;
+  font-size: 15px;
+  margin-bottom: 20px;
+}
+
+.philosophy-content .philosophy-lead {
+  color: #ffffff;
+  font-family: Georgia, serif;
+  font-size: 23px;
+  line-height: 1.65;
+  margin-bottom: 28px;
+}
+
+.philosophy-highlight {
+  display: flex;
+  align-items: flex-start;
+  gap: 17px;
+  background: rgba(255,255,255,0.09);
+  border-left: 3px solid #d9a441;
+  border-radius: 8px;
+  padding: 23px;
+  margin: 30px 0;
+}
+
+.philosophy-highlight svg {
+  flex-shrink: 0;
+  color: #e4d19d;
+  font-size: 23px;
+  margin-top: 4px;
+}
+
+.philosophy-highlight p {
+  color: #ffffff;
+  font-family: Georgia, serif;
+  font-size: 17px;
+  margin-bottom: 0;
+}
+
+/* =========================================
+   5. FUTURE GOALS
+========================================= */
+
+.goals-section {
+  background: #f8f8f1;
+  padding: 90px 0;
+}
+
+.goals-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 22px;
 }
 
-.interest-card {
-  background: #ffffff;
+.goal-card {
   padding: 30px;
-  border-radius: 16px;
+  background: #ffffff;
   border: 1px solid #e3eae1;
+  border-radius: 16px;
   transition: 0.3s ease;
 }
 
-.interest-card > svg {
-  color: #28704e;
-  font-size: 30px;
-  margin-bottom: 20px;
+.goal-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(23, 75, 56, 0.08);
 }
 
-.interest-card h3 {
+.goal-icon {
+  width: 48px;
+  height: 48px;
+  background: #e5eee4;
+  color: #18543b;
+  border-radius: 13px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  margin-bottom: 23px;
+}
+
+.goal-card > span {
+  display: block;
+  color: #8b9a8e;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.3px;
+  margin-bottom: 15px;
+}
+
+.goal-card h3 {
   color: #174b38;
   font-family: Georgia, serif;
-  font-size: 19px;
+  font-size: 21px;
   line-height: 1.4;
-  margin-bottom: 12px;
+  margin-bottom: 15px;
 }
 
-.interest-card p {
+.goal-card p {
   color: #718077;
   font-size: 14px;
-  line-height: 1.8;
+}
+
+.goals-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 17px;
+  background: #e5eee4;
+  border-radius: 14px;
+  padding: 25px;
+  margin-top: 28px;
+}
+
+.goals-note svg {
+  flex-shrink: 0;
+  color: #28704e;
+  font-size: 24px;
+  margin-top: 4px;
+}
+
+.goals-note p {
+  color: #365744;
+  font-size: 15px;
+  margin-bottom: 0;
 }
 
 /* =========================================
-   CURRENT RESEARCH / THESIS
+   6. BEYOND ACADEMIA
 ========================================= */
 
-.thesis-section {
-  padding: 85px 0;
-  background: #174b38;
+.beyond-section {
+  background: #ffffff;
+  padding: 95px 0;
 }
 
-.thesis-content {
-  max-width: 900px;
+.beyond-layout {
+  display: grid;
+  grid-template-columns: 0.8fr 1.5fr;
+  gap: 80px;
 }
 
-.thesis-content > span {
-  color: #c4ddc8;
+.beyond-heading > span {
+  color: #28704e;
 }
 
-.thesis-content h2 {
-  color: #ffffff;
-  font-family: Georgia, serif;
-  font-size: 36px;
-  margin-bottom: 25px;
+.beyond-heading h2 {
+  color: #174b38;
 }
 
-.thesis-content h3 {
-  color: #f1f6ee;
-  font-family: Georgia, serif;
-  font-size: 24px;
-  line-height: 1.6;
+.beyond-heading h2 span {
+  color: #28704e;
+}
+
+.beyond-icon {
+  color: #18543b;
+  background: #e5eee4;
+  border: none;
+}
+
+.beyond-content p {
+  color: #647268;
+  font-size: 15px;
   margin-bottom: 20px;
 }
 
-.thesis-content p {
-  color: #d7e5d9;
-  font-size: 15px;
-  line-height: 1.9;
-  max-width: 750px;
-}
-
-.thesis-tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-  margin-top: 25px;
-}
-
-.thesis-tags span {
+.beyond-content .beyond-lead {
   color: #174b38;
+  font-family: Georgia, serif;
+  font-size: 23px;
+  line-height: 1.65;
+  margin-bottom: 28px;
+}
+
+/* =========================================
+   7. CLOSING SECTION
+========================================= */
+
+.about-closing {
   background: #e5eee4;
-  padding: 9px 15px;
-  border-radius: 30px;
-  font-size: 12px;
-  font-weight: 600;
+  padding: 80px 0;
+  text-align: center;
+}
+
+.about-closing span {
+  display: block;
+  color: #28704e;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.about-closing h2 {
+  color: #174b38;
+  font-family: Georgia, serif;
+  font-size: clamp(30px, 4vw, 43px);
+  line-height: 1.35;
+  margin-bottom: 20px;
+}
+
+.about-closing p {
+  max-width: 650px;
+  margin: 0 auto;
+  color: #647268;
+  font-size: 15px;
 }
 
 /* =========================================
    RESPONSIVE DESIGN
 ========================================= */
 
-@media (max-width: 850px) {
+@media (max-width: 900px) {
   .about-intro {
     grid-template-columns: 1fr;
     gap: 35px;
   }
 
-  .interest-grid {
+  .philosophy-layout,
+  .beyond-layout {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .goals-grid {
     grid-template-columns: repeat(2, 1fr);
   }
 }
 
-@media (max-width: 600px) {
+@media (max-width: 650px) {
   .about-container {
     width: 90%;
   }
 
   .about-hero,
+  .journey-section,
   .academic-section,
-  .research-interest-section,
-  .thesis-section {
-    padding: 55px 0;
+  .philosophy-section,
+  .goals-section,
+  .beyond-section,
+  .about-closing {
+    padding: 58px 0;
   }
 
   .education-grid,
-  .interest-grid {
+  .goals-grid {
     grid-template-columns: 1fr;
   }
 
-  .about-intro-text h2,
-  .section-heading h2 {
+  .about-intro-text h2 {
     font-size: 26px;
   }
 
-  .thesis-content h2 {
-    font-size: 29px;
+  .journey-content {
+    grid-template-columns: 43px 1fr;
+    gap: 12px;
+    margin-bottom: 35px;
   }
 
-  .thesis-content h3 {
+  .journey-icon {
+    width: 40px;
+    height: 40px;
+    font-size: 18px;
+  }
+
+  .journey-text {
+    padding-left: 4px;
+  }
+
+  .journey-text h3 {
     font-size: 20px;
+  }
+
+  .philosophy-content .philosophy-lead,
+  .beyond-content .beyond-lead {
+    font-size: 20px;
+  }
+
+  .philosophy-heading h2,
+  .beyond-heading h2 {
+    font-size: 39px;
+  }
+
+  .goal-card,
+  .education-card {
+    padding: 25px;
   }
 }

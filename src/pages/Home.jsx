@@ -104,14 +104,14 @@ function Home() {
 
 
             {/* ORCID */}
-            <a href="#" target="_blank" rel="noreferrer">
+            <a href="https://orcid.org/my-orcid?orcid=0009-0002-1840-6335" target="_blank" rel="noreferrer">
               <SiOrcid />
               <span>ORCID</span>
             </a>
 
 
             {/* ResearchGate */}
-            <a href="#" target="_blank" rel="noreferrer">
+            <a href="https://www.researchgate.net/profile/Afroja-Bristy-2" target="_blank" rel="noreferrer">
               <SiResearchgate />
               <span>ResearchGate</span>
             </a>
