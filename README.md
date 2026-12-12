@@ -3,7 +3,7 @@
 This is the personal academic portfolio of Afroja Akter Bristy, a Physics educator and researcher currently conducting research at Universiti Putra Malaysia (UPM), Malaysia.
 
 This portfolio provides an overview of her academic background, research interests, teaching experience, and professional journey.
-
+Live : https://afroja-akter-bristy.netlify.app/
 ---
 
 ### Copyright Notice
