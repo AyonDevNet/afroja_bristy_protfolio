@@ -19,6 +19,7 @@ import {
 } from "react-icons/fa";
 
 import { FaLinkedin } from "react-icons/fa";
+import bristiImage from "../image/bristi2.png";
 
 
 function Home() {
@@ -146,11 +147,11 @@ function Home() {
 
 
           {/* Bristy's profile photograph */}
-          <img
-            src="./src/image/bristi2.png"
-            alt="Afroja Akter Bristy"
-            className="bristi-image"
-          />
+        <img
+        src={bristiImage}
+        alt="Afroja Akter Bristy"
+        className="bristi-image"
+      />
 
         </div>
 

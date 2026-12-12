@@ -142,7 +142,6 @@
   overflow: hidden;
   background: #dce9d9;
 }
-
 /* UPM campus image */
 .campus-background {
   position: absolute;
@@ -153,7 +152,7 @@
       rgba(248, 248, 242, 0.05),
       rgba(20, 55, 38, 0.08)
     ),
-    url("/images/bristi2.png");
+    url("../image/bristi2.png");
 
   background-size: cover;
   background-position: center;
