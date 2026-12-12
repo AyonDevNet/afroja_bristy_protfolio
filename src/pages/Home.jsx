@@ -76,8 +76,9 @@ function Home() {
           <div className="hero-buttons">
 
             <a
-              href="/documents/bristi-cv.pdf"
-              className="btn-primary"
+             href="/documents/Afroja-Akter-Bristy-CV.pdf"
+              className="nav-cv"
+              download
             >
               ↓ Download CV
             </a>

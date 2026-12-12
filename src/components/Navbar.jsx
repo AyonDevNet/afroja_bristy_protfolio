@@ -29,7 +29,7 @@ function Navbar() {
 
       {/* Download CV */}
       <a
-        href="/documents/bristi-cv.pdf"
+        href="/documents/Afroja-Akter-Bristy-CV.pdf"
         className="nav-cv"
         download
       >
